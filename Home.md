@@ -1,0 +1,3 @@
+Advance Is a Frame Work That is Open Source and Powerful that its Been Used to Power Up Android Apps,Desktop Exe and Websites,
+Its Been Used By Many Apps In the Background To make the Development Ease And Time Saving Where Developers Don't Need To Over Intergrate All They Need is to Download the Code That Is Documentation and They Have there Frame Work Ready to Use.
+Its Designed to in Mind that No more needs for Server Side Code to Perform Functions any Code Needed Can be Called From Within The App Since it has Offline Intergration Ability.
